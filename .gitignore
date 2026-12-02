@@ -1,0 +1,11 @@
+# Игнорируем скомпилированные файлы и мусор
+*.o
+*.out
+hello
+demo
+report.pdf
+*.aux
+*.log
+*.dvi
+.DS_Store
+Thumbs.db
