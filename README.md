@@ -121,7 +121,6 @@ ls -d /tmp/build.* 2>/dev/null   # ничего не осталось
 .
 ├── build.sh      # POSIX-скрипт сборки
 ├── hello.c       # тестовый исходник на C
-├── doc.tex       # тестовый исходник на TeX
 ├── README.md
 └── .gitignore    # исключает бинарники, .o, .aux, .log, .pdf и прочий мусор
 ```
