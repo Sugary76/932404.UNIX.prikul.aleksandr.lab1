@@ -1,4 +1,3 @@
-# Игнорируем скомпилированные файлы и мусор
 *.o
 *.out
 hello
@@ -9,3 +8,10 @@ report.pdf
 *.dvi
 .DS_Store
 Thumbs.db
+*.ko
+*.mod
+*.mod.c
+.*.cmd
+Module.symvers
+modules.order
+.tmp_versions/
