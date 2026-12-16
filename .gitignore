@@ -2,6 +2,7 @@
 *.out
 hello
 demo
+dedup
 report.pdf
 *.aux
 *.log
